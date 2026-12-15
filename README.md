@@ -12,7 +12,8 @@
     <link rel="canonical" href="https://matan26420.github.io/M.R--/">
     <meta property="og:image" content="https://matan26420.github.io/M.R--/1793908727293.jpg">
 <script type="application/ld+json">
-    {
+<link rel="manifest" href="/manifest.json">
+      {
       "@context": "https://schema.org",
       "@type": "HomeAndConstructionBusiness",
       "name": "M.R. הכל לבית",
