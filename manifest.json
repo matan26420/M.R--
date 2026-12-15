@@ -1,20 +1,28 @@
 {
-  "name": "האתר שלי",
-  "short_name": "האתר",
-  "start_url": "/",
-  "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "description": "M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "M.R–",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "M.R–",
+  "start_url": "/",
+  "theme_color": "#1a73e8",
   "icons": [
     {
-      "src": "/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "https://matan26420.github.io/M.R--/1793908727293.jpg",
+      "type": "image/jpeg",
+      "sizes": "1024x1024",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": true,
+      "width": 1024,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
     }
-  ]
+  ],
+  "id": "M.R "
 }
