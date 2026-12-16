@@ -48,6 +48,7 @@
     }
 
     body {
+
         font-family: 'Heebo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         background: #1d2733;
         color: #333;
@@ -58,7 +59,21 @@
         overflow-x: hidden;
         line-height: 1.65;
     }
-
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+  .container, main, section {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
     body::before {
         content: '';
         position: fixed;
