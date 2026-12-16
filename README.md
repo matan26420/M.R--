@@ -224,7 +224,7 @@
         position: absolute;
         top: calc(100% + 8px);
         inset-inline-start: 0;
-        width: 290px;
+        width: 100px;
         max-width: 85vw;
         background: #fff;
         border: 1px solid #e3e8f0;
